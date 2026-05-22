@@ -1,6 +1,11 @@
 # ResumeCoder — AI-Powered Interview Preparation Platform
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-blue?style=for-the-badge)](https://skill-gap-ai-three.vercel.app/)
+
+**Live Demo:** [https://skill-gap-ai-three.vercel.app/](https://skill-gap-ai-three.vercel.app/)
+
 A full-stack web application that uses AI (Llama 3.3 70B via Groq) to analyze resumes against job descriptions, generate interview questions, identify skill gaps, create preparation roadmaps, and build improved resumes.
+
 
 ## Features
 
